@@ -1,0 +1,7 @@
+# Vehicle Detection Dataset
+path: G:/all download/thầy thường/dataset_yolo
+train: images/train
+val: images/val
+
+nc: 8
+names: ['auto', 'bus', 'car', 'light_motor_vehicle', 'motorcycle', 'multi-axle', 'tractor', 'truck']
